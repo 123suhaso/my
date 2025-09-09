@@ -1,0 +1,19 @@
+fastapi>=0.68.0
+uvicorn>=0.15.0
+prometheus-client>=0.14.0
+
+# PostgreSQL + ORM
+psycopg2-binary>=2.9.0      # PostgreSQL driver (sync)
+SQLAlchemy[asyncio]>=1.4.0  # ORM with async support
+asyncpg>=0.27.0             # Async PostgreSQL driver
+
+# Data models & validation
+pydantic>=1.8.0
+
+# OpenAI SDKs
+tiktoken>=0.4.0
+openai>=1.0.0
+azure-ai-openai>=1.0.0
+
+# API helpers
+python-multipart>=0.0.5
